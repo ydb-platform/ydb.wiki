@@ -72,6 +72,8 @@ Mentor: Andrey Fomichev (https://github.com/fomichev3000)
 ### Implement etcd API over YDB
 **TODO: add detailed description**
 
+Mentor: Oleg Doronin (https://github.com/dorooleg)
+
 ### Add support for Debezium record format in Change Data Capture
 https://github.com/ydb-platform/ydb/issues/101
 
