@@ -111,6 +111,8 @@ Kafka supports different sources/sinks for communicating with external systems. 
 
 Languages: Java
 
+Mentor: Oleg Doronin (https://github.com/dorooleg)
+
 ### Implementation Apache Nifi YDB Sink
 [Apache NiFi](https://nifi.apache.org/) supports powerful and scalable directed graphs of data routing, transformation, and system mediation logic. In this project, you need to implement ydb as a sink for the data graph in Apache NiFi
 
