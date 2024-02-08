@@ -28,7 +28,7 @@ cd ~/ydbwork/ydb
 ```
 mkdir ~/kistore
 cd ~/ydbwork/ydb
-export YDB_PG_EXPERIMENT_ENABLE=1
+export YDB_EXPERIMENTAL_PG=1
 ./ydb/public/tools/local_ydb/local_ydb deploy --fixed-ports --ydb-working-dir ~/kistore --ydb-binary-path ./ydb/apps/ydbd/ydbd
 ```
 
