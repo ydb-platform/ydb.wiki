@@ -70,7 +70,9 @@ Mentor: Aleksey Stankevichus (https://github.com/the-ancient-1)
 Mentor: Andrey Fomichev (https://github.com/fomichev3000)
 
 ### Implement etcd API over YDB
-**TODO: add detailed description**
+There is currently a partial solution for this project. You can find the solution [here](https://github.com/pavelbezpravel/ydb) But this solution has significant disadvantages: low performance and support for not all etcd services, such as Auth, Lease, Cluster, Maintenance, Watch, AlarmMember and etc. The full list of services can be found [here](https://etcd.io/docs/v3.5/dev-guide/api_reference_v3/) This project offers to take part in this competition and solve this problems
+
+Language: C++
 
 Mentor: Oleg Doronin (https://github.com/dorooleg)
 
@@ -81,11 +83,10 @@ Mentor: Ilnaz Nizametdinov (https://github.com/CyberROFL)
 
 ## Embedding
 
-### Integration Airflow and YDB Federated Queries
+### Implementation of the r7 office plugin for YDB Federated Query
+Nowadays r7 office is getting more and more popular. R7 office allows to import data from external databases. We can already find the similar solutions for other databases, for example ClickHouse https://github.com/in2sql/xldb-r7-free This project proposes to implement this functionality for the YDB Federated Query
 
-Federated queries are the ability to take a query and provide solutions based on information from many different sources. Airflow™ pipelines are defined in Python, allowing for dynamic pipeline generation. This allows for writing code that instantiates pipelines dynamically. In this project it's neccessary to implement the node of this pipeline which communicates with YDB Federated Queries
-
-Languages: C++, Python
+Language: JavaScript
 
 Mentor: Oleg Doronin (https://github.com/dorooleg)
 
@@ -97,33 +98,10 @@ Languages: Python
 
 Mentor: Oleg Doronin (https://github.com/dorooleg)
 
-### Integration Apache Superset and YDB Federated Queries
-
-Federated queries are the ability to take a query and provide solutions based on information from many different sources. After the data has already been proccessed it's usefull to visualize them. There is the [Apache Superset](https://superset.apache.org/) for this purpose. Apache Superset uses the [SQL Alchemy](https://www.sqlalchemy.org/) to communcate with external systems. SQL Alchemy already supports YDB and is used in Datalens. In this project, this functionality needs to be integrated into Apache Superset
-
-Languages: Python
-
-Mentor: Oleg Doronin (https://github.com/dorooleg)
-
-### Implementation YDB Kafka Connection Sink
-
-Kafka supports different sources/sinks for communicating with external systems. It's easy to find the list of these sources/sinks [here](https://www.confluent.io/product/connectors). As we can see there is no YDB as a sink. This project involves a new implementation of the YDB sink. The example of sink implementation can be found [here](https://github.com/kakao/kafka-sink-connector/blob/master/src/main/java/com/kakao/connector/kafka/KafkaSinkTask.java)
-
-Languages: Java
-
-Mentor: Oleg Doronin (https://github.com/dorooleg)
-
 ### Implementation Apache Nifi YDB Sink
 [Apache NiFi](https://nifi.apache.org/) supports powerful and scalable directed graphs of data routing, transformation, and system mediation logic. In this project, you need to implement ydb as a sink for the data graph in Apache NiFi
 
 Languages: Java
-
-Mentor: Oleg Doronin (https://github.com/dorooleg)
-
-### Python Notebook and Federated Queries
-[The Jupyter Notebook](https://jupyter.org/) is a web-based interactive computing platform. This tool is very popular for data analysis and visualization. It is necessary to develop a library that will allow users to conveniently interact with Federated Queries in the Jupyter Notebook environment
-
-Languages: Python
 
 Mentor: Oleg Doronin (https://github.com/dorooleg)
 
