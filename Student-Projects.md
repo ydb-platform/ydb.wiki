@@ -45,7 +45,7 @@ Currently YDB CLI (https://ydb.tech/en/docs/getting_started/cli) supports CSV an
 * if you want to know how modern systems serialize their data
 * if you want to get experience in data transfer between such systems
 
-Mentor: Artem Zuikov (https://github.com/4ertus2)
+Mentor: ???
 
 ## YDB Core (C++)
 ### Optimize TEvVPut/TEvVGet message serialization
@@ -83,25 +83,10 @@ Mentor: Ilnaz Nizametdinov (https://github.com/CyberROFL)
 
 ## Embedding
 
-### Implementation of the r7 office plugin for YDB Federated Query
-Nowadays r7 office is getting more and more popular. R7 office allows to import data from external databases. We can already find the similar solutions for other databases, for example ClickHouse https://github.com/in2sql/xldb-r7-free This project proposes to implement this functionality for the YDB Federated Query
+### Implementation of the r7 office plugin for YDB
+Nowadays r7 office is getting more and more popular. R7 office allows to import data from external databases. We can already find the similar solutions for other databases, for example ClickHouse https://github.com/in2sql/xldb-r7-free This project proposes to implement this functionality for the YDB
 
 Language: JavaScript
-
-Mentor: Oleg Doronin (https://github.com/dorooleg)
-
-### Integration DBT and YDB Federated Queries
-
-Federated queries are the ability to take a query and provide solutions based on information from many different sources. [DBT](https://www.getdbt.com/product/what-is-dbt), short for data build tool, is an open source project for managing data transformations in a data warehouse. DBT are part of the [modern data stack](https://www.getdbt.com/blog/future-of-the-modern-data-stack). In this project it's neccessary to integrate the YDB Federated Queries into DBT
-
-Languages: Python
-
-Mentor: Oleg Doronin (https://github.com/dorooleg)
-
-### Implementation Apache Nifi YDB Sink
-[Apache NiFi](https://nifi.apache.org/) supports powerful and scalable directed graphs of data routing, transformation, and system mediation logic. In this project, you need to implement ydb as a sink for the data graph in Apache NiFi
-
-Languages: Java
 
 Mentor: Oleg Doronin (https://github.com/dorooleg)
 
