@@ -91,7 +91,7 @@ Language: JavaScript
 Mentor: Oleg Doronin (https://github.com/dorooleg)
 
 ### Support external data sources for YDB Federated Query
-YDB Federated Query allows users to perform a joint analysis of the data stored in various external data sources. A special service written in Go, [fq-connector-go](https://github.com/ydb-platform/fq-connector-go), provides YDB with an abstraction layer of a generic data source, hiding the peculiarities and details of the particular sources. Currently we are focused on extending the list of supported data sources with traditional RDBMs (like PostgreSQL, MySQL, MS SQL, Oracle an so on). However, YQ Federated Query is not limited to them? so we are looking towards support of NoSQL databases, object storages, message queues, monitoring systems, log storages.
+YDB Federated Query allows users to perform a joint analysis of the data stored in various external data sources. A special service written in Go, [fq-connector-go](https://github.com/ydb-platform/fq-connector-go), provides YDB with an abstraction layer of a generic data source, hiding the peculiarities and details of the particular sources. Currently we are focused on extending the list of supported data sources with traditional RDBMs (like PostgreSQL, MySQL, MS SQL, Oracle an so on). However, YDB Federated Query is not limited to them, so we are looking towards support of NoSQL databases, object storages, message queues, monitoring systems, log storages.
 
 Languages: Go, C++, Python
 
